@@ -15,3 +15,13 @@ Column Level Security 3 configuration steps are
   b. Create a new column security profile.
   c. Assign permissions and add the Project Managers team to the column security profile.
 When a calculated column includes a column that is secured, data might be displayed in the calculated column to users that don't have permission to the secured column. Both the original column and the calculated column should be secured.
+A business rule can be used to provide business recommendations based on business intelligence in a model-driven app form.Business rules  provide the ability of Data validation Automation.
+    Key Features of Business Rules
+    1.Automate Data Validation – Prevent incorrect data entry by enforcing conditions.
+    2.Set Field Values – Auto-fill fields based on predefined logic.
+    3.Show or Hide Fields – Control visibility based on user input.
+    4.Enable or Disable Fields – Make fields editable or read-only under certain conditions.
+    5.Trigger Notifications – Display custom error messages or warnings.
+    Create Conditional Logic – Apply rules based on specific criteria.
+Business process flows guide users to ensure they enter data consistently and follow the same steps every time. 
+Classic workflows and cloud flows run in the background and cannot be used to provide business recommendations.
