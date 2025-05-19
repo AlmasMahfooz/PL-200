@@ -52,3 +52,8 @@ which can then connect to the Microsoft 365 mailbox to send the email
 Stages are used to group steps together.
 Data steps are used to capture information, not to present conditional items.
 Workflow steps are used to trigger classic workflows, but these cannot connect to Microsoft 365 mailboxes natively.
+Action Step can be used to execute an action or workflow on demand. 
+
+To be able to execute an action or workflow on demand:
+  1.The business process flow must include an action step. If the action step runs a workflow, the workflow must be configured to run on demand.
+  2.The entity associated with the action or workflow must be the same as the entity associated with the business process flow.
