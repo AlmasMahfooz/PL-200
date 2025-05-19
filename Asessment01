@@ -47,3 +47,8 @@ Automated cloud flows are triggered in the background when a condition is met, s
 The scope of a business rule should be set to Table to ensure that it is executed on the server side.
 The All forms scope will ensure that the business rule can be used only on model-driven forms and not canvas app forms.
 Quick view form and Main form are invalid scopes for a business rule.
+In business process flow, Condition components are used to show/hide steps based on a condition presented to the user. A flow step is used to trigger a Microsoft Power Automate flow,
+which can then connect to the Microsoft 365 mailbox to send the email
+Stages are used to group steps together.
+Data steps are used to capture information, not to present conditional items.
+Workflow steps are used to trigger classic workflows, but these cannot connect to Microsoft 365 mailboxes natively.
