@@ -41,3 +41,6 @@ Key Difference between use of IsEmpty() and Empty() in power apps is below
   a.IsEmpty() checks if a table or collection has no records.
   b.Empty() creates an empty table.
 Like IsBlank(), The IsEmpty expression exists only in Microsoft Power Apps, not Microsoft Power Automate.
+A synchronous (or real-time) classic workflow can show a message to a user. An automated cloud flow, a scheduled cloud flow, and an asynchronous classic workflow cannot show a message to a user.
+Business process flow, guide user through a specific process and  prevent from continuing in the process based on specific conditions. 
+Automated cloud flows are triggered in the background when a condition is met, such as a record being created or modified. Automated cloud flows cannot interact with the user session itself to prevent users from continuing forward.
