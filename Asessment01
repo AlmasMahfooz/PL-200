@@ -58,3 +58,14 @@ To be able to execute an action or workflow on demand:
   1.The business process flow must include an action step. If the action step runs a workflow, the workflow must be configured to run on demand.
   2.The entity associated with the action or workflow must be the same as the entity associated with the business process flow.
 The SaveData formula saves data from a collection locally on a device. 
+System administrator is needed to provision a new Power Pages in the environment.The system administrator role has full permission to customize or administer the environment, including creating, modifying, and assigning security roles. 
+The system customizer role has access to perform customization tasks but is not allowed to view any data in the system tables
+The environment maker role can create resources within an environment including apps, connections, custom connectors, gateways, and flows by using Microsoft Power Automate.
+The service writer role has create and update privileges to all out-of-the-box and custom tables.
+The only place where a Power BI tile can be added in a model-driven app is a Dynamics 365 user dashboard.
+A Quick View form is added to a main form to show columns from a parent record. The Quick View form is configured for the parent record table.
+Card forms are used in views, not on forms.
+To add an app to the site map of a model-driven app, a custom page must be used. This is a special type of canvas app.
+The action for modern commands in model-driven apps can be defined by using Power Fx formulas or JavaScript.
+Synchronization of email using server-side synchronization is a prerequisite for using the Dynamics 365 App for Outlook. 
+Server profiles are used to manage connection information for the email server used to process emails associated with a Dataverse row.
