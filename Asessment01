@@ -57,3 +57,4 @@ Action Step can be used to execute an action or workflow on demand.
 To be able to execute an action or workflow on demand:
   1.The business process flow must include an action step. If the action step runs a workflow, the workflow must be configured to run on demand.
   2.The entity associated with the action or workflow must be the same as the entity associated with the business process flow.
+The SaveData formula saves data from a collection locally on a device. 
