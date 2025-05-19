@@ -1,1 +1,4 @@
-
+Dataflows in Microsoft Dataverse provide a way to extract, transform, and load (ETL) data into Dataverse from various sources and has native capabilities to send failure notifications to power platform.
+While they allow scheduled data imports, their scheduling capabilities are more basic compared to Azure Data Factory.
+A scheduled cloud flow can be used to set the specific days to run but will not natively send failure notifications.
+Instant cloud flows run when a user triggers the flow, not on a schedule.  An automated flow runs when an event happens, not on a schedule.
