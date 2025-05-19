@@ -35,3 +35,9 @@ An automated cloud flow is triggered when an event occurs such as when a new rec
 A Switch action is used to test whether a column is equal to a specific value.
 Copilot is an AI-powered assistant that helps you build flows by suggesting actions and providing guidance throughout the flow creation process.
 Copilot in cloud flows allows you to create automation that helps streamline your workflow through quick and easy natural language expressions. 
+Empty() checks for absence of data, while IsBlank() checks for whitespace or empty strings.
+IsBlank expression exists only in Microsoft Power Apps and not in Microsoft Power Automate. So in Power Automate if need to check for absence of data then need to use Empty()
+Key Difference between use of IsEmpty() and Empty() in power apps is below 
+  a.IsEmpty() checks if a table or collection has no records.
+  b.Empty() creates an empty table.
+Like IsBlank(), The IsEmpty expression exists only in Microsoft Power Apps, not Microsoft Power Automate.
