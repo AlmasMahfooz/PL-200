@@ -4,3 +4,14 @@ A scheduled cloud flow can be used to set the specific days to run but will not 
 Instant cloud flows run when a user triggers the flow, not on a schedule.  An automated flow runs when an event happens, not on a schedule.
 Rollup column and Calculated Columns both help automate data processing, but differently and servce the different purpose.
 Rollup columns acuomatically recalculate once a day or manually refreshed whereas calculated columns show real-time calculations.
+Setting the Creating a new activity property on the Books table allows activities such as tasks, emails, appointments, and letters to be added to the timeline but not notes.
+Parental behavior means that child records are deleted when a parent record is deleted.
+The Restrict action on Delete means that a parent record cannot be deleted if it has any child records.
+Referential behavior does not delete child records when a parent is deleted; only the link to the parent is removed from the child record.Child records are never deleted for this action. 
+The Remove Link action on Delete allows parent records to be deleted, but child records are not deleted; only the link to the parent is removed from the child record.
+Key Difference: Remove Link only removes the reference, whereas Referential Behavior defines how deletion impacts related records.
+Column Level Security 3 configuration steps are
+  a. Enable column security on the Milestone status column.
+  b. Create a new column security profile.
+  c. Assign permissions and add the Project Managers team to the column security profile.
+When a calculated column includes a column that is secured, data might be displayed in the calculated column to users that don't have permission to the secured column. Both the original column and the calculated column should be secured.
