@@ -23,5 +23,11 @@ A business rule can be used to provide business recommendations based on busines
     4.Enable or Disable Fields – Make fields editable or read-only under certain conditions.
     5.Trigger Notifications – Display custom error messages or warnings.
     Create Conditional Logic – Apply rules based on specific criteria.
+
+    https://learn.microsoft.com/en-us/training/modules/define-create-business-rules/media/editor.png#lightbox
+
+
+
+
 Business process flows guide users to ensure they enter data consistently and follow the same steps every time. 
 Classic workflows and cloud flows run in the background and cannot be used to provide business recommendations.
