@@ -44,3 +44,6 @@ Like IsBlank(), The IsEmpty expression exists only in Microsoft Power Apps, not 
 A synchronous (or real-time) classic workflow can show a message to a user. An automated cloud flow, a scheduled cloud flow, and an asynchronous classic workflow cannot show a message to a user.
 Business process flow, guide user through a specific process and  prevent from continuing in the process based on specific conditions. 
 Automated cloud flows are triggered in the background when a condition is met, such as a record being created or modified. Automated cloud flows cannot interact with the user session itself to prevent users from continuing forward.
+The scope of a business rule should be set to Table to ensure that it is executed on the server side.
+The All forms scope will ensure that the business rule can be used only on model-driven forms and not canvas app forms.
+Quick view form and Main form are invalid scopes for a business rule.
