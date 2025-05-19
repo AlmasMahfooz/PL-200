@@ -2,3 +2,5 @@ Dataflows in Microsoft Dataverse provide a way to extract, transform, and load (
 While they allow scheduled data imports, their scheduling capabilities are more basic compared to Azure Data Factory.
 A scheduled cloud flow can be used to set the specific days to run but will not natively send failure notifications.
 Instant cloud flows run when a user triggers the flow, not on a schedule.  An automated flow runs when an event happens, not on a schedule.
+Rollup column and Calculated Columns both help automate data processing, but differently and servce the different purpose.
+Rollup columns acuomatically recalculate once a day or manually refreshed whereas calculated columns show real-time calculations.
