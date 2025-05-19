@@ -31,3 +31,7 @@ A business rule can be used to provide business recommendations based on busines
 
 Business process flows guide users to ensure they enter data consistently and follow the same steps every time. 
 Classic workflows and cloud flows run in the background and cannot be used to provide business recommendations.
+An automated cloud flow is triggered when an event occurs such as when a new record is created in Microsoft Dataverse. 
+A Switch action is used to test whether a column is equal to a specific value.
+Copilot is an AI-powered assistant that helps you build flows by suggesting actions and providing guidance throughout the flow creation process.
+Copilot in cloud flows allows you to create automation that helps streamline your workflow through quick and easy natural language expressions. 
