@@ -11,3 +11,9 @@ step-by-step sequence for creating a solution
 The Set function is used to set a global variable whereas UpdateContext function is used to set the globally available variable.
 A user must have one or more web roles to access protected content in Power Pages. Before users can access protected content, they must authenticate by using a configured identity provider. 
 Examples of Identity provider are Azure Active Directory (Azure AD) ,Microsoft Entra ID, Facebook Authentication, Google Authentication,Twitter Authentication,LinkedIn Authenticatio and Local Sign-in (Username & Password)
+Authenticated users must have a web role assigned to them to be able to access pages and data within a Power Pages. 
+IN Power Pages , table permissions are used to grant different levels of permissions to web roles to be able to restrict access to the records held within the table. For example,
+giving Self Access table permissions will only allow the logged in user to see their own information.
+Power Pages web files can be stored as a note with an attachment or in Microsoft Azure Blob storage.
+The only place where a Power BI tile can be added in a model-driven app is a Dynamics 365 user dashboard.
+A classic workflow can be used as a real-time workflow and the interface can be locked until the workflow has completed running
