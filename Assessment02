@@ -8,3 +8,6 @@ step-by-step sequence for creating a solution
   4.Define Environment Variables
   5.Modify or Remove Environment Variables
   6.Export and Deploy the Solution (the solution can be exported as managed or unmanaged.)
+The Set function is used to set a global variable whereas UpdateContext function is used to set the globally available variable.
+A user must have one or more web roles to access protected content in Power Pages. Before users can access protected content, they must authenticate by using a configured identity provider. 
+Examples of Identity provider are Azure Active Directory (Azure AD) ,Microsoft Entra ID, Facebook Authentication, Google Authentication,Twitter Authentication,LinkedIn Authenticatio and Local Sign-in (Username & Password)
