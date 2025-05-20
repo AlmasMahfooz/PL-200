@@ -1,1 +1,10 @@
-
+MVP (Minimum Viable Product) development is a strategy used in product development to create a version of a product with just enough features to satisfy early adopters and gather valuable feedback.
+There is no componenet versioning in Power Apps.
+Bitbucket – Another Git-based system that allows teams to manage Power Platform projects efficiently.
+step-by-step sequence for creating a solution  
+  1.Create or Select a Publisher
+  2.Create a Solution
+  3.Add Assets to the Solution
+  4.Define Environment Variables
+  5.Modify or Remove Environment Variables
+  6.Export and Deploy the Solution (the solution can be exported as managed or unmanaged.)
