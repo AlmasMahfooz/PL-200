@@ -17,3 +17,16 @@ giving Self Access table permissions will only allow the logged in user to see t
 Power Pages web files can be stored as a note with an attachment or in Microsoft Azure Blob storage.
 The only place where a Power BI tile can be added in a model-driven app is a Dynamics 365 user dashboard.
 A classic workflow can be used as a real-time workflow and the interface can be locked until the workflow has completed running
+
+
+
+
+
+
+
+
+
+
+
+https://learn.microsoft.com/en-us/training/modules/get-started-with-powerapps-common-data-service/
+Challenge project - Build applications and automation solutions https://learn.microsoft.com/en-us/training/modules/challenge-project-build-applications-automation-solutions/2-prepare
