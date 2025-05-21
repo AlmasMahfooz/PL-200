@@ -14,3 +14,77 @@ The System Customizer role in Dataverse is designed for users who need full cust
     Security Role Management: They can assign security roles to users and delegate customization tasks.
     Testing Customizations: Since they have restricted access to system tables, they may need to create records for testing.
     Environment Control: They can manage Dataverse environments but do not have full administrative privileges.
+If company uses Power platform within the 365 tenant, then company can allow spefici user to manage the environment within the tenant,for this use needs to be assigned appropriate role (microsoft 365 role) such as  Power Platform administrator, from within the Microsoft 365 admin center. 
+o create a Column Security Profile in Dataverse, follow these steps:
+
+Steps to Create a Column Security Profile
+Enable Column Security on a Column:
+
+Sign in to Power Apps.
+Navigate to Solutions and select the table containing the column.
+Under Schema, go to Columns and select the column.
+Expand Advanced Options and enable Column Security.
+Click Save.
+
+Create a Column Security Profile:
+Open the Power Platform Admin Center.
+Go to Settings > Security.
+Select Field Security Profiles and click New.
+Enter a Name and Description for the profile.
+Save the profile.
+
+Assign Permissions to the Profile:
+Open the newly created Column Security Profile.
+Click Field Permissions.
+Select the column and configure permissions:
+Allow Read – Users can view the column data.
+Allow Update – Users can modify the column data.
+Allow Create – Users can set the column data when creating a record.
+Save the changes.
+
+Assign Users or Teams to the Profile:
+In the Column Security Profile, go to Users and Teams.
+Add the users or teams who need access.
+Save and publish the profile.
+Once configured, only assigned users or teams will have access to the secured column data
+
+
+In Power Apps, merge behavior occurs when importing solutions that contain overlapping components. However, not all components support merging—some follow a "top wins" approach, where the latest imported solution overrides previous configurations.
+
+Components That Support Merge Behavior
+The following components merge when multiple solutions modify them:
+Model-Driven Apps – Changes from different solutions are combined.
+Forms – Customizations from multiple solutions are merged.
+Site Maps – Navigation structures are merged when solutions modify them.
+
+Components That Follow "Top Wins" Behavior
+Other components do not merge and instead follow a "top wins" approach:
+
+Tables (Entities)
+Columns (Fields)
+Views
+Business Rules
+Workflows
+Plugins
+Dashboards
+Reports
+
+This means that if two solutions modify the same table or workflow, the latest imported solution overwrites the previous one.
+
+
+The "Top Wins" approach in Power Apps refers to how certain components behave when importing solutions. Instead of merging changes from multiple solutions, the latest imported solution overwrites previous configurations.
+Key Aspects of the Top Wins Approach
+No Merging: Unlike components that support merging (e.g., forms and site maps), "Top Wins" components replace existing configurations.
+Latest Import Takes Priority: If two solutions modify the same component, the most recently imported solution overrides the previous one.
+Commonly Affected Components:
+Tables (Entities)
+Columns (Fields)
+Views
+Business Rules
+Workflows
+Plugins
+Dashboards
+Reports
+
+This approach ensures consistency but requires careful planning to avoid unintended overwrites when deploying solutions.
+More:https://learn.microsoft.com/en-us/power-platform/alm/solution-layers-alm
