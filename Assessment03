@@ -1,0 +1,16 @@
+A template for data import will have the columns defined with the correct data types. Using this spreadsheet to enter data will ensure that the data is pre-validated and will reduce errors when importing the data into the Dataverse environment.
+Intersect Table
+In Dataverse, an intersect table is used to manage many-to-many (N:N) relationships between entities. When you create an N:N relationship between two tables, Dataverse automatically generates an intersect table to store the associations between records.
+For example, if you have a Student table and a Class table, and each student can enroll in multiple classes while each class can have multiple students, an intersect table is created to track these relationships.
+Key Features of Intersect Tables:
+    Hidden Structure: The intersect table is not directly visible in the Dataverse UI but exists behind the scenes to manage relationships.
+    Automatic Creation: When an N:N relationship is defined, Dataverse automatically generates the intersect table.
+    Data Retrieval: You can query intersect tables using FetchXML or the Dataverse Web API.
+    Limitations: Since intersect tables are system-managed, you cannot add custom fields to them. If you need additional attributes, you may need to create a manual intersect entity instead.
+The System Customizer role in Dataverse is designed for users who need full customization rights but limited data access.
+    System Customizer Role Properties
+    Customization Rights: Users can modify all tables, including standard and custom tables.
+    Limited Data Access: They can only view records they create within the Account, Contact, and Activity tables.
+    Security Role Management: They can assign security roles to users and delegate customization tasks.
+    Testing Customizations: Since they have restricted access to system tables, they may need to create records for testing.
+    Environment Control: They can manage Dataverse environments but do not have full administrative privileges.
