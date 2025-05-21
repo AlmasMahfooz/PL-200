@@ -105,3 +105,7 @@ Security & Governance: Helps maintain data integrity and compliance across envir
 
 Managed properties are use to control which of the managed solution components can be customized after solution import.
 To approve email addresses in Dataverse, two roles are required, the Global Administrator role in the tenant and the System Administrator role in Dataverse. 
+
+Related and Unrelated Functions:https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-relate-unrelate
+Relationships:https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-edit-entity-relationships
+https://learn.microsoft.com/en-us/power-automate/dataverse/relate-unrelate-rows
