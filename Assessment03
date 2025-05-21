@@ -14,8 +14,11 @@ The System Customizer role in Dataverse is designed for users who need full cust
     Security Role Management: They can assign security roles to users and delegate customization tasks.
     Testing Customizations: Since they have restricted access to system tables, they may need to create records for testing.
     Environment Control: They can manage Dataverse environments but do not have full administrative privileges.
+
+More on Relationship:https://pnp.github.io/blog/post/let-s-tame-dataverse-how-to-reference-many-to-many-relationships/
+
 If company uses Power platform within the 365 tenant, then company can allow spefici user to manage the environment within the tenant,for this use needs to be assigned appropriate role (microsoft 365 role) such as  Power Platform administrator, from within the Microsoft 365 admin center. 
-o create a Column Security Profile in Dataverse, follow these steps:
+to create a Column Security Profile in Dataverse, follow these steps:
 
 Steps to Create a Column Security Profile
 Enable Column Security on a Column:
@@ -88,3 +91,17 @@ Reports
 
 This approach ensures consistency but requires careful planning to avoid unintended overwrites when deploying solutions.
 More:https://learn.microsoft.com/en-us/power-platform/alm/solution-layers-alm
+More than More:https://www.google.com/search?q=Top+win+approach+in+power+platform+when+importing+a+solution&sca_esv=6826f8eff1c5af49&rlz=1C1GCEU_enAE1162AE1162&ei=TaItaIShB7qLxc8PooK9WA&ved=0ahUKEwjE-5SOpbSNAxW6RfEDHSJBDwsQ4dUDCBA&uact=5&oq=Top+win+approach+in+power+platform+when+importing+a+solution&gs_lp=Egxnd3Mtd2l6LXNlcnAiPFRvcCB3aW4gYXBwcm9hY2ggaW4gcG93ZXIgcGxhdGZvcm0gd2hlbiBpbXBvcnRpbmcgYSBzb2x1dGlvbjIFECEYoAFItUFQ-gxY5z5wAngBkAEAmAH3AaABzimqAQcwLjEwLjE2uAEDyAEA-AEBmAIcoAKkKsICChAAGLADGNYEGEfCAgQQIRgVwgIHECEYoAEYCpgDAIgGAZAGCJIHBjIuOC4xOKAHglayBwYwLjguMTi4B5sq&sclient=gws-wiz-serp
+
+
+In Power Platform, downstream environments refer to environments that receive updates, deployments, or changes from upstream environments in an Application Lifecycle Management (ALM) process. These environments are typically used for testing, staging,
+or production after development work is completed.
+
+Key Aspects of Downstream Environments
+Deployment Flow: Changes move from development → test → production.
+Version Control: Ensures that updates are properly tested before reaching end users.
+Solution Management: Solutions are imported into downstream environments for validation.
+Security & Governance: Helps maintain data integrity and compliance across environments.
+
+Managed properties are use to control which of the managed solution components can be customized after solution import.
+To approve email addresses in Dataverse, two roles are required, the Global Administrator role in the tenant and the System Administrator role in Dataverse. 
