@@ -1,1 +1,15 @@
-
+Members of a marketing department use a model-driven app to view record documents that are stored in SharePoint.Model-driven apps use an IFrame to show documents stored in SharePoint. The permission level should be assigned in SharePoint to ensure that the marketing department members
+can edit the documents.
+Dataflows can connect to multiple data sources to ingest data, transform, and cleanse it, and check for duplicates before pushing the data to the required data system (such as Dataverse).
+System Administrator role in Power Apps has the highest level of permissions like 
+        Manage Security & Access – Assign roles, manage security groups, and control user permissions.
+        Set Up Data Loss Prevention (DLP) Policies – Ensure compliance and prevent unauthorized data sharing.
+        Monitor & Maintain Environments – Oversee environment strategy, capacity, and licensing.
+        Handle Integration & Migration – Manage data connections, integrations, and migrations.
+        Oversee Maker Activities – Track and support app creators within the organization.
+        Manage Power Platform Settings – Configure settings for Power Apps, Power Automate, and other Power Platform services
+In software development, downstream environments refer to stages where software moves closer to deployment and production. These environments typically include testing, staging, and production, where the focus shifts from development to validation, deployment, and maintenance.
+        Key Downstream Environments
+        Testing Environment – Used for quality assurance (QA), debugging, and verifying functionality.
+        Staging Environment – A replica of production where final testing occurs before release.
+        Production Environment – The live system where end users interact with the software.
