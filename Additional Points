@@ -13,3 +13,19 @@ In software development, downstream environments refer to stages where software 
         Testing Environment – Used for quality assurance (QA), debugging, and verifying functionality.
         Staging Environment – A replica of production where final testing occurs before release.
         Production Environment – The live system where end users interact with the software.
+In Power Platform, the approval action timeout refers to the maximum duration an approval request can remain pending before it automatically expires or moves to the next step in a workflow.
+        Key Aspects of Approval Action Timeout
+        Default Timeout – The approval request typically has a default expiration period (e.g., 30 days in Power Automate).
+        Custom Timeout Settings – You can configure a custom timeout using the "Configure run after" settings in Power Automate.
+        Handling Expired Approvals – If an approval times out, the flow can be set to take alternative actions, such as sending a notification or escalating the request.
+A Parallel Branch in Power Platform (specifically in Power Automate) allows multiple actions to run simultaneously instead of sequentially.
+        How Parallel Branch Works
+        Normally, actions in a flow execute one after another.
+        With a Parallel Branch, two or more actions can run at the same time.
+        The flow will only proceed to the next step after all parallel actions complete.
+
+
+
+
+
+https://www.youtube.com/watch?v=DADWqlKdL3s
