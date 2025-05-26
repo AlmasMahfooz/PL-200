@@ -23,7 +23,13 @@ A Parallel Branch in Power Platform (specifically in Power Automate) allows mult
         Normally, actions in a flow execute one after another.
         With a Parallel Branch, two or more actions can run at the same time.
         The flow will only proceed to the next step after all parallel actions complete.
-
+Assigning records to users in a Power Apps application typically involves using Dataverse or another data source with role-based access. Here’s how you can do it:
+Select the Record – In Power Apps, navigate to the list of records and choose the one you want to assign.
+Use the Assign Option – Click on the Assign button in the command bar.
+Choose the User or Team – In the assignment dialog, select whether to assign the record to a specific user or a team.
+Confirm the Assignment – Once selected, confirm the assignment to transfer ownership.
+Use Advanced Find for Bulk Assignments – If multiple records need reassignment, use Advanced Find to filter and assign them in bulk.
+Reassign Records (Admin Only) – Administrators can reassign all records from one user to another when necessary.
 
 
 
