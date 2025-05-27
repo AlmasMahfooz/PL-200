@@ -52,7 +52,8 @@ Save and publish the profile.
 Once configured, only assigned users or teams will have access to the secured column data
 
 
-In Power Apps, merge behavior occurs when importing solutions that contain overlapping components. However, not all components support merging—some follow a "top wins" approach, where the latest imported solution overrides previous configurations.
+In Power Apps, merge behavior occurs when importing solutions that contain overlapping components. However, not all components support merging—some follow a "top wins" 
+approach, where the latest imported solution overrides previous configurations.
 
 Components That Support Merge Behavior
 The following components merge when multiple solutions modify them:
@@ -75,7 +76,9 @@ Reports
 This means that if two solutions modify the same table or workflow, the latest imported solution overwrites the previous one.
 
 
-The "Top Wins" approach in Power Apps refers to how certain components behave when importing solutions. Instead of merging changes from multiple solutions, the latest imported solution overwrites previous configurations.
+The "Top Wins" approach in Power Apps refers to how certain components behave when importing solutions. Instead of merging changes from multiple solutions,
+the latest imported solution overwrites previous configurations.
+
 Key Aspects of the Top Wins Approach
 No Merging: Unlike components that support merging (e.g., forms and site maps), "Top Wins" components replace existing configurations.
 Latest Import Takes Priority: If two solutions modify the same component, the most recently imported solution overrides the previous one.
