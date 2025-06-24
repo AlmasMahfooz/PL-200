@@ -91,8 +91,9 @@ Team members must be able to access the same FAQ across multiple solutions.
 
 
 QUESTIONS
-1] Guest1 inquires about snow conditions several times each day of their stay.You need to create the FAQ solution content.What should you do first?
-
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1] Guest1 inquires about snow conditions several times each day of their stay.You need to create the FAQ solution content.
+What should you do first?
 Al Builder
 Suggest topics[correct]
 Automate
@@ -102,5 +103,22 @@ This is related to Chatbot FAQ solution, These chatbots are configured with "top
 By defining these topics, the chatbot can automatically respond to user inquiries and guide them through relevant information or actions within the Power App.
 Steps>> Import Topics from FAQ webpage>> Add a Topic >> Enable the topics
 
-
-2]
+------------------------- confirm these correct answer------------------------------------------------------------------------------------------------------------------------------
+2]You need to design the resort portal's email registration process.
+Which solutions should you use? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+Requirement: Implement the invitation code redemption Process.
+Solutions: a. Auto populate the invitation code fieldd on the sign-in screen from the email link.[Correct]
+           b.Embed the invitation code in the email link URL.
+           c.Send the customer their username and temporary password in the email link.
+Requirement: Validatte the user's email
+Solutions: a.Two-factor authentication [Correct]
+           b.Azure Active Directory Authentication
+           c.Social provided Sign-in
+           d.Invitation code Sign-up
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3]You need to design the resort portal to meet the business requirements.
+Which data source should you use?
+* Microsoft Excel
+* Azure SQL Database
+* SQL Server
+* Common Data Service
