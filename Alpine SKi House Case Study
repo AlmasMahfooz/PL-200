@@ -151,5 +151,23 @@ Because canvas apps are offline-capable.
 https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/offline-apps
 https://learn.microsoft.com/en-us/power-apps/mobile/canvas-mobile-offline-overview#mobile-offline-first
 https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/offline-apps
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+7]You need to design the resort portal’s email registration process.
+Which solution should you use?
+*Default the invitation code from the email upon logging into the portal
+*Auto-populate the invitation code field on the sign in screen from the email link
+*Embed the invitation code in the email link URL [Correct Answer]
+*Send the customer their username and temporary password in the email link
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+8]A guest asks about the start time of a specific scheduled event and wants to know what the snow conditions will be like during their stay.
+You need to determine how to design the chat solution to answer those questions.
+What should you do? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
 
+Scenario 1: Identify and reference the company event guest mentioned.
+Actions 1.Load the response into a variable. /2.Use smart matching to load an entity into a topic. /3.Load the extracted topic into a variable
+Scenario 2:Identify the attributes for snow conditions
+Actions 1.Create a new topic.2.Create a new variable.3.Create a new custom entity        
 
+correct answers Scenario 1:  Load the extracted topic into a variable
+correct answers Scenario 2:  Create a new custom entity   
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
