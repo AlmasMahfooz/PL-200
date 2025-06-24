@@ -137,3 +137,15 @@ Option: Where must the check-in Solution be available within the communication S
 Solutions:Chat Section of the solution/Microsoft 365 Apps selection grid/In an embedded webpage/In a Tab
 
 [Correct Answer].PowerApps Web Studio and In a Tab.
+Since communication solution is based on Teams then PowerApps web studio based app can be added in team's channed Tab.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+6]You need to design the guest check-in solution.Which technologies should you use? To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+Requirement:Develop the base check-in solution  
+Technology: Xamarin App/Power Apps Portal/Model -Driven App/Canvass App
+Requirement:Access rhe check-In Solution on the check-In devices
+Technology:Traditional Desktop Application/Web Browser/Power Apps Mobile App/Dynamics 365 phones and tablets
+
+
+[Corrct Answer] Canvass App and Power Apps Mobile App
+Because canvas apps are offline-capable.
+https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/offline-apps
