@@ -88,3 +88,19 @@ If quests ask about topics that are not listed in the FAQ, the chat solution mus
 
 Team members must be able to ask their own questions through a centrally managed communication solution instead of using the guest portal.
 Team members must be able to access the same FAQ across multiple solutions.
+
+
+QUESTIONS
+1] Guest1 inquires about snow conditions several times each day of their stay.You need to create the FAQ solution content.What should you do first?
+
+Al Builder
+Suggest topics[correct]
+Automate
+Trigger phrases
+
+This is related to Chatbot FAQ solution, These chatbots are configured with "topics," which are essentially conversation paths triggered by specific phrases or questions. 
+By defining these topics, the chatbot can automatically respond to user inquiries and guide them through relevant information or actions within the Power App.
+Steps>> Import Topics from FAQ webpage>> Add a Topic >> Enable the topics
+
+
+2]
