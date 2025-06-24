@@ -8,8 +8,6 @@ General
 2. Alpine Ski House does not employ technical staff and does not have the budget to hire an external firm to develop solutions. 
    There are two team members who are proficient at Microsoft Excel formulas. Any solution created must use the capabilities of current team members.
 
-
-
 Communication
 * Communication between staff members is primarily conducted through email and SMS text messages.
 * Conversations between staff members and guest often lost.
@@ -32,7 +30,6 @@ Resort policies and event inquiries
 * Guests can also go to the website to view the extensive list of frequently asked questions (FAQ) compiled over the years. Many of the answers to the FAQ's are out of date.
 
 
-
 SOLUTIONS:
 All solutions must be simple to use, easy to maintain, and represent the brand of the resort.
 You must implement the following solutions:
@@ -41,7 +38,6 @@ You must implement the following solutions:
 * a resort portal
 * a chat solution
 * a check-in solution
-
 
 
 >Centrally managed communication solution
@@ -115,10 +111,13 @@ Solutions: a.Two-factor authentication [Correct]
            b.Azure Active Directory Authentication
            c.Social provided Sign-in
            d.Invitation code Sign-up
+
+https://learn.microsoft.com/en-us/power-pages/security/authentication/set-authentication-identity
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 3]You need to design the resort portal to meet the business requirements.
 Which data source should you use?
-* Microsoft Excel
+* Microsoft Excel[Correct]
 * Azure SQL Database
 * SQL Server
 * Common Data Service
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
