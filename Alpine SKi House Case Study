@@ -120,4 +120,20 @@ Which data source should you use?
 * Azure SQL Database
 * SQL Server
 * Common Data Service
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------- CHECK------------------------------------------------------------------------------------------------------------------------------
+4]You need to design and create the solution for gathering contact information from guests for marketing purposes.
+What should you use? To answer, select the appropriate options In the answer area. NOTE: Each correct selection is worth one point.
+Action: Extract Business Card Data
+Solutions: a.AI Builder/b.Common Data Service/c.Power Virtual Agents/d.Poer Automate
+Action: Implement the contact gathering solution.
+Solutions:Create a new entity exteration component,Integrate the solution with Azure Cognitive Service,Use a prebuild AI Model.
+
+[Correct Answer]. AI Builder and Use a prebuild AI Model.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+5]You need to embed the check-in solution into the communication solution. To answer, select the appropriate options in the answer area. NOTE: Each correct selection is worth one point.
+Option: What must you use to embed the check-In Solution? 
+Solutions:Visual Studio/PowerApps Web Studio/AI Builder/Commom Data Service
+Option: Where must the check-in Solution be available within the communication Solution?
+Solutions:Chat Section of the solution/Microsoft 365 Apps selection grid/In an embedded webpage/In a Tab
+
+[Correct Answer].PowerApps Web Studio and In a Tab.
