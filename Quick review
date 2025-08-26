@@ -6,4 +6,9 @@ Basic requirements that users’ accounts must meet before the users can be adde
 > The user’s account must be enabled in Microsoft Entra ID prior to adding the user to the environment. 
 
 
+In Power automate the missing or empty value would be varified by using EMPTY()
+Example
+empty(triggerOutputs()?['body/OrderNumber'])
+empty() checks whether a value is null, blank, or an empty string.
+It works well with SharePoint fields that might return null or "" depending on how the data is stored.
 
