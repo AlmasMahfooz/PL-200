@@ -8,7 +8,11 @@ Basic requirements that users’ accounts must meet before the users can be adde
 
 In Power automate the missing or empty value would be varified by using EMPTY()
 Example
+-----------------------------------------------
 empty(triggerOutputs()?['body/OrderNumber'])
+-----------------------------------------------
 empty() checks whether a value is null, blank, or an empty string.
 It works well with SharePoint fields that might return null or "" depending on how the data is stored.
+
+By synchronous classic workflow , a real-time process automation meant,as it shows the  message as per the automation result to the user.
 
