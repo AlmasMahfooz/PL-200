@@ -1,4 +1,9 @@
 Quick review points
 -------------------
+Basic requirements that users’ accounts must meet before the users can be added to Dataverse environments.
+> The user must have a license to be added to the environment. 
+> If there is a security group assigned to the environment, the user must be a member of it.
+> The user’s account must be enabled in Microsoft Entra ID prior to adding the user to the environment. 
+
 
 
