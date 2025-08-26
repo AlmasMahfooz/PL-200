@@ -14,7 +14,9 @@ Column Level Security 3 configuration steps are
   a. Enable column security on the Milestone status column.
   b. Create a new column security profile.
   c. Assign permissions and add the Project Managers team to the column security profile.
-When a calculated column includes a column that is secured, data might be displayed in the calculated column to users that don't have permission to the secured column. Both the original column and the calculated column should be secured.
+When a calculated column includes a column that is secured, data might be displayed in the calculated column to users that don't have permission to the secured column. Both the original column and the calculated
+column should be secured.
+
 A business rule can be used to provide business recommendations based on business intelligence in a model-driven app form.Business rules  provide the ability of Data validation Automation.
     Key Features of Business Rules
     1.Automate Data Validation – Prevent incorrect data entry by enforcing conditions.
@@ -25,8 +27,6 @@ A business rule can be used to provide business recommendations based on busines
     Create Conditional Logic – Apply rules based on specific criteria.
 
     https://learn.microsoft.com/en-us/training/modules/define-create-business-rules/media/editor.png#lightbox
-
-
 
 
 Business process flows guide users to ensure they enter data consistently and follow the same steps every time. 
@@ -43,7 +43,8 @@ Key Difference between use of IsEmpty() and Empty() in power apps is below
 Like IsBlank(), The IsEmpty expression exists only in Microsoft Power Apps, not Microsoft Power Automate.
 A synchronous (or real-time) classic workflow can show a message to a user. An automated cloud flow, a scheduled cloud flow, and an asynchronous classic workflow cannot show a message to a user.
 Business process flow, guide user through a specific process and  prevent from continuing in the process based on specific conditions. 
-Automated cloud flows are triggered in the background when a condition is met, such as a record being created or modified. Automated cloud flows cannot interact with the user session itself to prevent users from continuing forward.
+Automated cloud flows are triggered in the background when a condition is met, such as a record being created or modified. Automated cloud flows cannot interact with the user session itself to prevent users from 
+continuing forward.
 The scope of a business rule should be set to Table to ensure that it is executed on the server side.
 The All forms scope will ensure that the business rule can be used only on model-driven forms and not canvas app forms.
 Quick view form and Main form are invalid scopes for a business rule.
@@ -58,7 +59,8 @@ To be able to execute an action or workflow on demand:
   1.The business process flow must include an action step. If the action step runs a workflow, the workflow must be configured to run on demand.
   2.The entity associated with the action or workflow must be the same as the entity associated with the business process flow.
 The SaveData formula saves data from a collection locally on a device. 
-System administrator is needed to provision a new Power Pages in the environment.The system administrator role has full permission to customize or administer the environment, including creating, modifying, and assigning security roles. 
+System administrator is needed to provision a new Power Pages in the environment.The system administrator role has full permission to customize or administer the environment, including creating, modifying, 
+and assigning security roles. 
 The system customizer role has access to perform customization tasks but is not allowed to view any data in the system tables
 The environment maker role can create resources within an environment including apps, connections, custom connectors, gateways, and flows by using Microsoft Power Automate.
 The service writer role has create and update privileges to all out-of-the-box and custom tables.
