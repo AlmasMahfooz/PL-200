@@ -29,6 +29,12 @@ for the same dataverse environment as of website.
 # All new sites created in Power Pages are private (visibility) by default , for 30 days trial and if not converted to Production will be deleted after 30 days.
 # If environment expires before the trial site expires, you'll lose access to your trial site.
 # Maintenance mode of web site restrict users from browsing the website.
+# Power Platform administrator and Dynamics 365 administrator are the Microsoft Entra ROles and members of these roles can change the website visibility.
+
+Assessment Link
+https://learn.microsoft.com/en-us/training/modules/power-pages-administration/check
+
+
 
 
 B. Integrate Power Pages with web-based technologies
