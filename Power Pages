@@ -10,10 +10,18 @@ Power Pages administration
             >>> convert websites to production
 
     >>> Website configuration
-    >>> Security
-    >>> Production Monitoring abd Support
-    >>> compliance and privacy
+            >>> website features setup like multilingual,search options, integrations with other technologies
+            >>> network configuration, keys and certifications
+            >>> security features IP restriction,application firewall etc
 
+    >>> Security
+            >>> Maintain user accounts, web roles, registration, invitation processes,authentication and authorization, permission to control access to website contents etc.
+
+    >>> Production Monitoring abd Support
+            >>> Deploye new features,Monitor performance,troubleshoot issues,Analyze logs etc
+
+    >>> compliance and privacy
+           >>> Protect business data and maintain data privacy.
 
 Integrate Power Pages with web-based technologies
 Authenticate and user management in Power Pages
