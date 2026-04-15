@@ -62,6 +62,14 @@ Authorization -  This process determines if "User A is allowed to do X."
 
 # Local Authentication: users are always tracked in Dataverse as contacts (stored in the Dataverse contact row.)
 # External authentication: Credentials and password management are handled by external identity provider 
+# Microsoft Entra ID B2C identity provider is the recommended provider for authentication. If external provider support like Facebook is required, 
+then it can be configured in Microsoft Entra ID B2C instead of the website.
+
+
+Exercise - Use an invitation to register users
+https://learn.microsoft.com/en-us/training/modules/power-pages-authentication-user-management/exercise
+
+
 
 D. Power Pages maintenance and troubleshooting
 -------------------------------------------------
