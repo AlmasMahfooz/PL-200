@@ -39,10 +39,18 @@ https://learn.microsoft.com/en-us/training/modules/power-pages-administration/ch
 
 B. Integrate Power Pages with web-based technologies
 ------------------------------------------------------
-SharePoint Document Library integration with Power Pages
-video
-https://learn.microsoft.com/en-us/training/modules/power-pages-integration/sharepoint
+   >>> SharePoint Document Library integration with Power Pages
+       video
+       https://learn.microsoft.com/en-us/training/modules/power-pages-integration/sharepoint
+   
+   >>> Power BI Report and Dashboard Integration with Power Pages
+       Need to enable the Power BI visualization and the Power BI Embedded Service in the Power Platform admin center.
+       Power BI visualization provide Publish to web feature: Anyone with the link can view it 
+       Power BI Embedded Service: external users authenticated by your application (Username/password in your database) instead Power BI License or Entra ID.
+       Any identity provider (Google, Facebook, LinkedIn)
 
+   >>> Model-driven Charts ub Power Pages
+        
 
 
 C. Authenticate and user management in Power Pages
