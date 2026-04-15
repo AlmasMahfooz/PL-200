@@ -4,6 +4,11 @@ https://learn.microsoft.com/en-us/training/paths/administer-power-pages/
 Topics:
 Power Pages administration
     >>> Life Cycle Operations
+            >>> create/delete websites
+            >>> license assignments
+            >>> website visibility control
+            >>> convert websites to production
+
     >>> Website configuration
     >>> Security
     >>> Production Monitoring abd Support
@@ -16,5 +21,7 @@ Power Pages maintenance and troubleshooting
 
 
 
-
-.
+Tutorial and Videos
+--------------------
+https://learn.microsoft.com/en-us/power-pages/getting-started/tutorial-overview
+https://learn.microsoft.com/en-us/power-pages/training-videos/
