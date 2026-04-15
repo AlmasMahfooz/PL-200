@@ -49,11 +49,20 @@ B. Integrate Power Pages with web-based technologies
        Power BI Embedded Service: external users authenticated by your application (Username/password in your database) instead Power BI License or Entra ID.
        Any identity provider (Google, Facebook, LinkedIn)
 
-   >>> Model-driven Charts ub Power Pages
+   >>> Model-driven Charts with Power Pages
         
+Assessment Link
+https://learn.microsoft.com/en-us/training/modules/power-pages-integration/check
 
 
 C. Authenticate and user management in Power Pages
+-----------------------------------------------------
+Authentication - This process is a verification of "they are who they say they are."
+Authorization -  This process determines if "User A is allowed to do X."
+
+# Local Authentication: users are always tracked in Dataverse as contacts (stored in the Dataverse contact row.)
+# External authentication: Credentials and password management are handled by external identity provider 
+
 D. Power Pages maintenance and troubleshooting
 
 
