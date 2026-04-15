@@ -2,12 +2,13 @@ Administer Power Pages
 https://learn.microsoft.com/en-us/training/paths/administer-power-pages/
 
 Topics:
-Power Pages administration
+A. Power Pages administration
+----------------------------
     >>> Life Cycle Operations
             >>> create/delete websites
             >>> license assignments
             >>> website visibility control
-            >>> convert websites to production
+            >>> convert websites to production                        
 
     >>> Website configuration
             >>> website features setup like multilingual,search options, integrations with other technologies
@@ -23,9 +24,16 @@ Power Pages administration
     >>> compliance and privacy
            >>> Protect business data and maintain data privacy.
 
-Integrate Power Pages with web-based technologies
-Authenticate and user management in Power Pages
-Power Pages maintenance and troubleshooting
+# Power Pages Design Studio,Power Pages Admin Center and Portal Management App are tools used for Power Pages administrations mentioned above and requires system administrator role
+for the same dataverse environment as of website.
+# All new sites created in Power Pages are private (visibility) by default , for 30 days trial and if not converted to Production will be deleted after 30 days.
+# If environment expires before the trial site expires, you'll lose access to your trial site.
+# Maintenance mode of web site restrict users from browsing the website.
+
+
+B. Integrate Power Pages with web-based technologies
+C. Authenticate and user management in Power Pages
+D. Power Pages maintenance and troubleshooting
 
 
 
