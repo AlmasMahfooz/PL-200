@@ -2,3 +2,13 @@ https://learn.microsoft.com/en-us/training/paths/manage-microsoft-power-platform
 The primary key in Dataverse is a Globally Unique Identifier (GUID), which uniquely identifies each row in a table.
 
 Security can't be assign to the developer Environment in power platform, why?
+
+
+
+working with Environment..
+
+
+
+customization by using solution
+https://learn.microsoft.com/en-us/power-apps/maker/data-platform/solutions-overview
+
