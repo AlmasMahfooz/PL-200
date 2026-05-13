@@ -1,1 +1,12 @@
+Microsoft Power Pages does not provide a standard "HTML-only" static website in the traditional sense of simple file hosting. Instead, it is a sophisticated Software as a Service 
+(SaaS) platform built on top of Microsoft Dataverse, designed for data-driven business applications
 
+Any user with appropriate security privileges in Model-Driven Apps (Dataverse) or Power BI Pro/Premium licenses can create personal dashboards in Power Platform. These are tailored, private
+dashboards built in []Power BI Service ("My Workspace") or within []Dynamics 365 Apps to visualize data specific to a user's role
+
+https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/register-custom-api
+
+The TriggerOutputs() function is used whenever you need to access anything from within the body in addition to info from the header.
+The triggerFormDataValue() function is used to return a single value matching a key name in form-data or form-encoded trigger outputs. 
+The triggerBody() function is a referencing function that lets you fetch attributes from the body of the trigger.
+The result() function is used to return the inputs and outputs from the top-level actions inside the specified scoped action, such as For_each, Until, and Scope.
