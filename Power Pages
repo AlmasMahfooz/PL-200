@@ -77,6 +77,8 @@ Portal Owner role and system customizer role can do most of the task in power pa
 Site Checker feature is available in the Power Pages admin center and runs diagnostic checks
 
 
+A list component in Power Pages is always bound to a table view from Dataverse. If the table does not have a defined view, there is nothing to display,
+and the list component cannot be added. Creating a view resolves this by defining the fields, filters, and layout of the records to show.
 
 Tutorial and Videos
 --------------------
