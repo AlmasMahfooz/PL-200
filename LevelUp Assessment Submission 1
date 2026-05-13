@@ -1,0 +1,1428 @@
+Submissions
+Here are your latest answers:
+
+Question 1
+ In Dataverse, it is possible to set different access privileges for each type of activity such as email, appointment, and task.
+
+Choices:
+-
+True
+-
+False
+Response: False
+
+Feedback: Correct. Access control is uniform across all activity types.
+
+Correct answer: False
+
+Score: 1 out of 1 Yes
+
+Question 2
+ A site administrator is tasked with configuring a Power Pages site to meet the following requirements:
+
+Apply corporate branding across all pages
+
+Manage user authentication and permissions
+
+Monitor site security
+
+Customize data forms and views
+
+Which combination of Design Studio workspaces should the administrator primarily use to fulfill these tasks?
+
+Choices:
+-
+Pages, Data, and Security workspaces
+-
+Pages, Styling, and Data workspaces
+-
+Styling, Set up, and Security workspaces
+-
+Set up, Data, and Styling workspaces
+Response: Pages, Styling, and Data workspaces
+
+Feedback: Incorrect. This combination lacks the workspace needed for configuring authentication and security settings.
+
+Correct answer: Styling, Set up, and Security workspaces
+
+Score: 0 out of 1 No
+
+Question 3
+ You’re configuring a classic workflow in Dynamics 365. Which of the following options can be used to trigger the workflow?
+
+Choices:
+-
+When a record is assigned
+-
+When a record is deleted
+-
+On a weekly timer
+-
+When a field changes
+Response: When a field changes
+
+Feedback: Correct. Field changes are valid trigger events.
+
+Correct answer: When a record is assigned , When a record is deleted , When a field changes
+
+Score: 0.33 out of 1 
+
+Question 4
+ In a model-driven app, you want to display a filtered list of records that users can access quickly from the navigation pane. This list should be based on specific criteria and not editable by end users. Which type of view should you configure to meet this requirement?
+
+Choices:
+-
+Public View
+-
+Advanced Find View
+-
+Lookup View
+-
+Quick View
+Response: Public View
+
+Feedback: Correct. Public View is designed to be shared across users. It can be configured with specific filters and appears in the navigation pane and is not editable by end users.
+
+Correct answer: Public View
+
+Score: 1 out of 1 Yes
+
+Question 5
+ Match each feature with its corresponding benefit of Microsoft Dataverse.
+
+Features:
+
+Items:
+-
+Role-based security
+-
+Common Data Model
+-
+Excel add-in support
+-
+Calculated columns and workflows
+-
+Power Apps integration
+Choices:
+-
+Productivity tools
+-
+Logic and validation
+-
+Helps to secure data
+-
+Access your Dynamics 365 data
+-
+Rich metadata
+Response: Role-based security => Helps to secure data
+
+Response: Common Data Model => Rich metadata
+
+Response: Excel add-in support => Productivity tools
+
+Response: Calculated columns and workflows => Logic and validation
+
+Response: Power Apps integration => Access your Dynamics 365 data
+
+Correct answer: Role-based security => Helps to secure data, Common Data Model => Rich metadata, Excel add-in support => Productivity tools, Calculated columns and workflows => Logic and validation, Power Apps integration => Access your Dynamics 365 data
+
+Score: 1 out of 1 Yes
+
+Question 6
+ Which of these features are built-in to all model-driven apps?
+
+Choices:
+-
+Editable Grids
+-
+Excel Integration
+-
+Power BI Dashboards
+-
+Personal Views
+-
+Timeline Activity View
+Response: Editable Grids
+
+Feedback: Correct. Editable grids are built-in.
+
+Response: Excel Integration
+
+Feedback: Correct. Excel integration is built-in for easy data export/import.
+
+Response: Power BI Dashboards
+
+Feedback: Incorrect. Power BI dashboards are separate from model-driven app built-in dashboards.
+
+Response: Personal Views
+
+Feedback: Correct. Personal views allow users to save filtered views
+
+Response: Timeline Activity View
+
+Feedback: Correct. Timeline Activity View is included for records
+
+Correct answer: Editable Grids , Excel Integration , Personal Views , Timeline Activity View
+
+Score: 0 out of 1 No
+
+Question 7
+ Match each step of building a model-driven app with its correct description.
+
+Items:
+-
+Build the Data Model
+-
+Define Forms, Views, and Dashboards
+-
+Build Business Rules
+-
+Build Process Flows
+-
+Compose the App
+Choices:
+-
+Create business logic like validations and calculations.
+-
+Define entities, relationships, and fields.
+-
+Arrange forms and views for the user interface.
+-
+Automate business processes with guided flows.
+-
+Combine components to create the final app
+Response: Build the Data Model => Define entities, relationships, and fields.
+
+Response: Define Forms, Views, and Dashboards => Arrange forms and views for the user interface.
+
+Response: Build Business Rules => Create business logic like validations and calculations.
+
+Response: Build Process Flows => Automate business processes with guided flows.
+
+Response: Compose the App => Combine components to create the final app
+
+Correct answer: Build the Data Model => Define entities, relationships, and fields., Define Forms, Views, and Dashboards => Arrange forms and views for the user interface., Build Business Rules => Create business logic like validations and calculations., Build Process Flows => Automate business processes with guided flows., Compose the App => Combine components to create the final app
+
+Score: 1 out of 1 Yes
+
+Question 8
+ Classic workflows in Dynamics 365 can only be used as background workflows and not for real-time processing.
+
+Choices:
+-
+True
+-
+False
+Response: False
+
+Feedback: Correct. Classic workflows support both real-time and background execution depending on configuration.
+
+Correct answer: False
+
+Score: 1 out of 1 Yes
+
+Question 9
+ Match the solution type with its appropriate usage:
+
+Items:
+-
+Managed
+-
+Unmanaged
+Choices:
+-
+Used for development and changes
+-
+Used for deploying to production environments
+Response: Managed => Used for deploying to production environments
+
+Response: Unmanaged => Used for development and changes
+
+Correct answer: Managed => Used for deploying to production environments, Unmanaged => Used for development and changes
+
+Score: 1 out of 1 Yes
+
+Question 10
+ While creating a classic workflow, which required property must be defined first before continuing setup?
+
+Choices:
+-
+Default owner
+-
+Scope of operation
+-
+Table (Entity)
+-
+Timeout period
+Response: Table (Entity)
+
+Feedback: Correct. You must select the Table (Entity) to bind the workflow.
+
+Correct answer: Table (Entity)
+
+Score: 1 out of 1 Yes
+
+Question 11
+ Who can create personal dashboards?
+
+Choices:
+-
+System administrators only
+-
+Any user within a model-driven app
+-
+Maker portal managers only
+-
+External users outside the organization
+Response: Any user within a model-driven app
+
+Feedback: Correct. Users create personal dashboards within model-driven apps.
+
+Correct answer: Any user within a model-driven app
+
+Score: 1 out of 1 Yes
+
+Question 12
+ Which of the following best describes how Copilot assists in creating a cloud flow in Power Automate?
+
+Choices:
+-
+Copilot only provides templates for common flows and cannot generate custom flows.
+-
+Copilot generates a flow structure based on natural language prompts, including triggers and actions.
+-
+Copilot requires users to manually configure all connections and parameters after generating the flow.
+-
+Copilot is only available in the classic designer and does not support editing existing flows.
+Response: Copilot generates a flow structure based on natural language prompts, including triggers and actions.
+
+Feedback: Correct. Copilot interprets your natural language prompt to generate a flow structure that includes a trigger and one or more actions, helping you automate tasks quickly
+
+Correct answer: Copilot generates a flow structure based on natural language prompts, including triggers and actions.
+
+Score: 1 out of 1 Yes
+
+Question 13
+ An admin wants to restrict access to a specific environment so that only members of a project team can use it. What is the most effective way to implement this restriction?
+
+Choices:
+-
+Remove all users from the tenant except the project team
+-
+Use security groups to control access to the environment.
+-
+Assign the System Administrator role to the project team
+-
+Disable environment access in Power Platform Admin Center.
+Response: Use security groups to control access to the environment.
+
+Feedback: Correct. Security groups allow precise control over who can access an environment, without affecting tenant-wide access.
+
+Correct answer: Use security groups to control access to the environment.
+
+Score: 1 out of 1 Yes
+
+Question 14
+ You're tasked with deploying a Power Platform solution that includes sensitive customer data, custom connectors, and managed solutions. The organization operates in multiple regions and requires strict data residency compliance. Which of the following environment strategies best supports these requirements?
+
+Choices:
+-
+Use a single default environment for all users and solutions to simplify management
+-
+Create multiple production environments per region, each with its own data policies and DLP rules
+-
+Use sandbox environments for storing sensitive data and testing managed solutions.
+-
+Deploy all solutions in trial environments to avoid licensing costs and simplify experimentation.
+Response: Create multiple production environments per region, each with its own data policies and DLP rules
+
+Feedback: Correct. Creating multiple production environments per region allows for data residency compliance, custom DLP policies, and regional governance
+
+Correct answer: Create multiple production environments per region, each with its own data policies and DLP rules
+
+Score: 1 out of 1 Yes
+
+Question 15
+ Match the Power Pages component category with its corresponding feature:
+
+Items:
+-
+Responsive Design
+-
+Web Templating
+-
+Content Permissions
+-
+Case Deflection
+Choices:
+-
+Functionality
+-
+Content
+-
+Security
+-
+Extensibility
+Response: Responsive Design => Functionality
+
+Response: Web Templating => Extensibility
+
+Response: Content Permissions => Security
+
+Response: Case Deflection => Content
+
+Correct answer: Responsive Design => Content, Web Templating => Extensibility, Content Permissions => Security, Case Deflection => Functionality
+
+Score: 0.5 out of 1 
+
+Question 16
+ An organization wants to rapidly deploy a customer-facing portal that includes secure data submission, appointment scheduling, and user authentication. They prefer a solution that minimizes development time while allowing future customization. Which Power Pages template would be most appropriate to start with?
+
+Choices:
+-
+Custom template with blank layout
+-
+Data submission template
+-
+Starter portal template
+-
+Scheduling template
+Response: Scheduling template
+
+Feedback: Correct. The Scheduling template includes built-in features for appointment booking, user authentication, and integration with Dataverse, making it ideal for rapid deployment with future customization options.
+
+Correct answer: Scheduling template
+
+Score: 1 out of 1 Yes
+
+Question 17
+ You are creating a new column in a custom table in Microsoft Dataverse. You want to ensure the column supports text input, is visible in search, and is not mandatory.
+
+Which configuration should you choose?
+
+Choices:
+-
+Data type: Whole number, Required: Business Recommended, Searchable: Off
+-
+Data type: Multiple lines of text, Required: Required, Searchable: On
+-
+Data type: Single line of text, Required: Optional, Searchable: On
+-
+Data type: Yes/No, Required: Required, Searchable: Off
+Response: Data type: Single line of text, Required: Optional, Searchable: On
+
+Feedback: Correct. This configuration matches the requirements.
+
+Correct answer: Data type: Single line of text, Required: Optional, Searchable: On
+
+Score: 1 out of 1 Yes
+
+Question 18
+ A sales manager wants to ensure that whenever a new lead is created in the Dataverse table, the "Priority" column is automatically set to "High" if the "Estimated Revenue" exceeds ₹1,00,000. They also want this logic to apply across model-driven apps and Power Automate flows. What is the most appropriate solution?
+
+Choices:
+-
+Use a business rule to set the "Priority" column based on the "Estimated Revenue" condition.
+-
+Use a canvas app formula to update the "Priority" column during form submission
+-
+Create a Power BI report to monitor high-value leads and manually update the priority.
+-
+Add a required field validation in the form designer for the "Priority" column.
+Response: Use a business rule to set the "Priority" column based on the "Estimated Revenue" condition.
+
+Feedback: Correct. Business rules allow declarative logic to set column values based on conditions, and they apply both client-side and server-side, making them effective across apps and flows.
+
+Correct answer: Use a business rule to set the "Priority" column based on the "Estimated Revenue" condition.
+
+Score: 1 out of 1 Yes
+
+Question 19
+ Match each Canvas app building block with its function:
+
+Items:
+-
+Power Apps Maker Portal
+-
+Power Apps Studio
+-
+Power Apps Mobile
+-
+Power Platform Admin Center
+Choices:
+-
+Run apps on phones and tablets
+-
+Create and edit canvas apps
+-
+Start apps using sample data or blank canvas
+-
+Manage environments and components
+Response: Power Apps Maker Portal => Create and edit canvas apps
+
+Response: Power Apps Studio => Start apps using sample data or blank canvas
+
+Response: Power Apps Mobile => Run apps on phones and tablets
+
+Response: Power Platform Admin Center => Manage environments and components
+
+Correct answer: Power Apps Maker Portal => Start apps using sample data or blank canvas, Power Apps Studio => Create and edit canvas apps, Power Apps Mobile => Run apps on phones and tablets, Power Platform Admin Center => Manage environments and components
+
+Score: 0.5 out of 1 
+
+Question 20
+ Match the classic workflow trigger method with its description:
+
+Items:
+-
+Manual Trigger
+-
+Child Workflow
+-
+Background Workflow
+-
+Real-Time Workflow
+Choices:
+-
+Runs immediately in response to an event without delay
+-
+Can be started by another parent workflow
+-
+Runs asynchronously after an event occurs
+-
+Initiated directly by a user through a command
+Response: Manual Trigger => Initiated directly by a user through a command
+
+Response: Child Workflow => Can be started by another parent workflow
+
+Response: Background Workflow => Runs asynchronously after an event occurs
+
+Response: Real-Time Workflow => Runs immediately in response to an event without delay
+
+Correct answer: Manual Trigger => Initiated directly by a user through a command, Child Workflow => Can be started by another parent workflow, Background Workflow => Runs asynchronously after an event occurs, Real-Time Workflow => Runs immediately in response to an event without delay
+
+Score: 1 out of 1 Yes
+
+Question 21
+ Which of the following are valid types of tables you can create in Microsoft Dataverse?
+
+Choices:
+-
+Relational
+-
+Virtual
+-
+Activity
+-
+Elastic
+Response: Virtual
+
+Feedback: Correct. Virtual tables connect to external data sources.
+
+Response: Activity
+
+Feedback: Correct. Activity tables track interactions
+
+Response: Elastic
+
+Feedback: Correct. Elastic tables handle large volumes of data.
+
+Correct answer: Virtual , Activity , Elastic
+
+Score: 1 out of 1 Yes
+
+Question 22
+ You’ve been tasked with building a custom business app quickly, without learning to code. You need to integrate cloud services you already use. Which type of app-building approach should you consider?
+
+Choices:
+-
+Model-driven apps
+-
+Power Automate
+-
+Canvas apps
+-
+Power BI
+Response: Model-driven apps
+
+Feedback: Incorrect. Model-driven apps focus on data-first design.
+
+Correct answer: Canvas apps
+
+Score: 0 out of 1 No
+
+Question 23
+ Solutions in Power Platform are used only for UI customization and not for managing backend components like security roles or tables.
+
+Choices:
+-
+True
+-
+False
+Response: False
+
+Feedback: Correct. Solutions are comprehensive containers for various Power Platform components.
+
+Correct answer: False
+
+Score: 1 out of 1 Yes
+
+Question 24
+ Which of the following correctly matches a Power BI building block with its primary function?
+
+Choices:
+-
+Dataset – A visual representation of data using charts and graphs
+-
+Report – A single-page collection of visuals from one or more datasets
+-
+Dashboard – A multi-page document that contains multiple visuals
+-
+Tile – A single visualization pinned to a dashboard
+Response: Tile – A single visualization pinned to a dashboard
+
+Feedback: Correct. A tile is an individual visualization (like a chart or KPI) that is pinned to a dashboard for quick access and monitoring.
+
+Correct answer: Tile – A single visualization pinned to a dashboard
+
+Score: 1 out of 1 Yes
+
+Question 25
+ You're designing a business application that requires secure, scalable data storage with logic and validation rules, while minimizing manual coding.
+
+Which platform capability is best suited to fulfill these needs?
+
+Choices:
+-
+Microsoft Excel
+-
+Microsoft Dataverse
+-
+Microsoft Access
+-
+Azure Notebooks
+Response: Microsoft Dataverse
+
+Feedback: Correct. Dataverse is a secure, scalable, low-code platform that supports logic, validation, and rich metadata.
+
+Correct answer: Microsoft Dataverse
+
+Score: 1 out of 1 Yes
+
+Question 26
+ A company is planning to build a secure, external-facing portal using Microsoft Power Pages. They want to enable authenticated access for different user roles, integrate business data from Microsoft Dataverse, and allow for advanced customization using standard web technologies. Which combination of Power Pages capabilities best supports this scenario?
+
+Choices:
+-
+Use Power Pages templates with anonymous access and embed Power BI for role-based data filtering.
+-
+Configure Power Pages with identity providers, use Dataverse for data storage, and apply custom styling using HTML, CSS, and JavaScript.
+-
+Build the portal using Power Apps Canvas apps and secure it with Microsoft Defender for Cloud Apps
+-
+Use SharePoint Online for data storage and customize the portal using Power Automate and Excel-based forms.
+Response: Configure Power Pages with identity providers, use Dataverse for data storage, and apply custom styling using HTML, CSS, and JavaScript.
+
+Feedback: Correct. Power Pages supports integration with identity providers, uses Microsoft Dataverse for secure data storage, and allows advanced customization using standard web technologies like HTML, CSS, and JavaScript.
+
+Correct answer: Configure Power Pages with identity providers, use Dataverse for data storage, and apply custom styling using HTML, CSS, and JavaScript.
+
+Score: 1 out of 1 Yes
+
+Question 27
+ You’re designing a Power Apps canvas app and want to prepare a form for new data input and then navigate users to the form screen.
+
+Which Power Fx formula would best support this behavior?
+
+Choices:
+-
+SubmitForm(EditForm1);Navigate(EditScreen1, None)
+-
+Navigate(EditScreen1, None)
+-
+NewForm(EditForm1);Navigate(EditScreen1, None)
+-
+EditForm(EditForm1);Navigate(EditScreen1, None)
+Response: NewForm(EditForm1);Navigate(EditScreen1, None)
+
+Feedback: Correct. NewForm initializes a blank form, followed by navigation.
+
+Correct answer: NewForm(EditForm1);Navigate(EditScreen1, None)
+
+Score: 1 out of 1 Yes
+
+Question 28
+ What is the primary purpose of using business process flows in an organization?
+
+Choices:
+-
+To automatically assign tasks to users based on their job titles
+-
+To restrict access to specific tables in Dataverse
+-
+To provide a visual guide that helps users follow defined steps toward a desired outcome
+-
+To replace all training programs for new employees
+Response: To provide a visual guide that helps users follow defined steps toward a desired outcome
+
+Feedback: Correct. Business process flows help users navigate tasks by showing clear steps, improving consistency and reducing training needs.
+
+Correct answer: To provide a visual guide that helps users follow defined steps toward a desired outcome
+
+Score: 1 out of 1 Yes
+
+Question 29
+ Which statement accurately reflects a limitation of business process flows in model-driven apps?
+
+Choices:
+-
+They cannot include required fields in any stage.
+-
+They automatically expand to the side pane on all devices.
+-
+They cannot be used with Dataverse columns.
+-
+They do not support conditional logic or automation on their own.
+Response: They do not support conditional logic or automation on their own.
+
+Feedback: Correct. Business process flows provide a guided experience but do not include built-in conditional logic or automation unless combined with other tools.
+
+Correct answer: They do not support conditional logic or automation on their own.
+
+Score: 1 out of 1 Yes
+
+Question 30
+ Neha is a business analyst who wants to create a report that combines data from an Excel file and a cloud-based CRM system. She also wants to share this report with her team so they can view it online and interact with the visuals. She’s new to Power BI and is exploring how its components work together.
+
+Which combination of Power BI components should Neha use to meet her needs?
+
+Choices:
+-
+Power BI Desktop to build the report, and Power BI Service to share and interact with it
+-
+Power BI Mobile to connect data sources and Power BI Gateway to publish the report
+-
+Power BI Service only, since it can both build and share reports
+-
+Power BI Report Builder to create the report and Power BI Desktop to publish it
+Response: Power BI Desktop to build the report, and Power BI Service to share and interact with it
+
+Feedback: Correct. Neha should use Power BI Desktop to connect to multiple data sources and build her report. Then she can publish it to the Power BI Service, where her team can view and interact with it online. This is the standard workflow for most Power BI users.
+
+Correct answer: Power BI Desktop to build the report, and Power BI Service to share and interact with it
+
+Score: 1 out of 1 Yes
+
+Question 31
+ Match the standard security role with its correct description:
+
+Items:
+-
+System Administrator
+-
+System Customizer
+-
+Basic User
+-
+Environment Maker
+Choices:
+-
+Full access to customize all tables and row-level privileges
+-
+Can create new resources associated with an environment
+-
+Full permissions and the most access to data and configuration
+-
+Can use apps but with limited access to system settings
+Response: System Administrator => Full access to customize all tables and row-level privileges
+
+Response: System Customizer => Full permissions and the most access to data and configuration
+
+Response: Basic User => Can use apps but with limited access to system settings
+
+Response: Environment Maker => Can create new resources associated with an environment
+
+Correct answer: System Administrator => Full permissions and the most access to data and configuration, System Customizer => Full access to customize all tables and row-level privileges, Basic User => Can use apps but with limited access to system settings, Environment Maker => Can create new resources associated with an environment
+
+Score: 0.5 out of 1 
+
+Question 32
+ A new administrator is learning about Microsoft Dataverse security. She wants to define logical divisions in her company to set boundaries for access to records.
+
+What should she use to structure these divisions?
+
+Choices:
+-
+Security roles
+-
+Access teams
+-
+Business units
+-
+Environments
+Response: Business units
+
+Feedback: Correct. Business units act as security boundaries in Dataverse.
+
+Correct answer: Business units
+
+Score: 1 out of 1 Yes
+
+Question 33
+ Security roles in Dataverse can be custom-built or predefined and reused across multiple environments.
+
+Choices:
+-
+True
+-
+False
+Response: True
+
+Feedback: Correct. Security roles can be standard (predefined) or custom-built by an administrator.
+
+Correct answer: True
+
+Score: 1 out of 1 Yes
+
+Question 34
+ Where are public (system) dashboards managed?
+
+Choices:
+-
+In the model-driven app only
+-
+In the Maker portal
+-
+Within personal user settings
+-
+On mobile apps exclusively
+Response: In the model-driven app only
+
+Feedback: Incorrect. They are not managed only in model-driven apps.
+
+Correct answer: In the Maker portal
+
+Score: 0 out of 1 No
+
+Question 35
+ Which of the following are components that can be included in dashboards?
+
+Choices:
+-
+Lists (Views) from tables
+-
+Embedded Power BI tiles
+-
+Web resources
+-
+Personal forms only
+Response: Embedded Power BI tiles
+
+Feedback: Correct. Power BI tiles can be embedded
+
+Response: Web resources
+
+Feedback: Correct. Web resources can be part of dashboards
+
+Correct answer: Lists (Views) from tables , Embedded Power BI tiles , Web resources
+
+Score: 0.67 out of 1 
+
+Question 36
+ In a model-driven Power App, what happens when a user deletes a SharePoint-managed document from within the app?
+
+Choices:
+-
+The document is removed from the app but remains in the SharePoint site.
+-
+The document is permanently deleted from both the app and the SharePoint site.
+-
+The document is archived in SharePoint and hidden from the app.
+-
+The document is moved to a temporary folder in SharePoint for recovery.
+Response: The document is permanently deleted from both the app and the SharePoint site.
+
+Feedback: Correct. When a SharePoint-managed document is deleted from a Power Apps or Dynamics 365 app, it is permanently deleted from both the app and the SharePoint site.
+
+Correct answer: The document is permanently deleted from both the app and the SharePoint site.
+
+Score: 1 out of 1 Yes
+
+Question 37
+ Which of these are benefits of using model-driven apps?
+
+Choices:
+-
+Consistent experience across devices
+-
+Requires extensive code for setup
+-
+Easy to build with configuration-first approach
+-
+Can build multiple apps from a single Dataverse environment
+Response: Consistent experience across devices
+
+Feedback: Correct. Model-driven apps provide consistent experience
+
+Response: Can build multiple apps from a single Dataverse environment
+
+Feedback: Correct. Multiple model-driven apps can be built from one environment.
+
+Correct answer: Consistent experience across devices , Easy to build with configuration-first approach , Can build multiple apps from a single Dataverse environment
+
+Score: 0.67 out of 1 
+
+Question 38
+ Which statement best describes how business process flows handle multiple tables in model-driven apps?
+
+Choices:
+-
+A business process flow can span up to five tables, allowing users to navigate related records across stages.
+-
+Business process flows can only be applied to a single table and cannot switch context.
+-
+Each table can only have one active business process flow at a time.
+-
+Switching between business process flows deletes the previous process instance.
+Response: A business process flow can span up to five tables, allowing users to navigate related records across stages.
+
+Feedback: Correct. Business process flows in model-driven apps can span up to five different tables, allowing users to move through stages that involve related records across those tables. This enables more complex, cross-functional processes to be modeled within a single flow.
+
+Correct answer: A business process flow can span up to five tables, allowing users to navigate related records across stages.
+
+Score: 1 out of 1 Yes
+
+Question 39
+ At Litware Solutions, the app development team is planning to move customizations from the development environment to the production environment. They want a method that aligns with application lifecycle management practices.
+
+Which feature of Power Platform best supports this need?
+
+Choices:
+-
+Using separate environments with no solution structure
+-
+Exporting customizations via Excel templates
+-
+Using Solutions to transport customizations
+-
+Sharing app links via email
+Response: Using Solutions to transport customizations
+
+Feedback: Correct. Solutions are containers used to move customizations across environments as part of ALM.
+
+Correct answer: Using Solutions to transport customizations
+
+Score: 1 out of 1 Yes
+
+Question 40
+ Contoso Ltd. wants to ensure that users enter consistent data and follow a defined series of steps when interacting with forms in a model-driven app.
+
+Which feature of Dataverse should they use?
+
+Choices:
+-
+Business rules
+-
+Workflows
+-
+Business process flows
+-
+Business logic with code
+Response: Business process flows
+
+Feedback: Correct. Business process flows ensure users enter data consistently in a specific sequence
+
+Correct answer: Business process flows
+
+Score: 1 out of 1 Yes
+
+Question 41
+ In Power Apps, which formula will allow a gallery to show only accounts that include a search keyword from a search box?
+
+Choices:
+-
+Accounts.TextSearchBox1.Text
+-
+Search(Accounts, TextSearchBox1.Text, "email", "name")
+-
+Search(TextSearchBox1.Text, Accounts, "email")
+-
+Filter(Accounts, TextSearchBox1.Text)
+Response: Search(Accounts, TextSearchBox1.Text, "email", "name")
+
+Feedback: Correct. The Search() function filters Accounts based on the input text.
+
+Correct answer: Search(Accounts, TextSearchBox1.Text, "email", "name")
+
+Score: 1 out of 1 Yes
+
+Question 42
+ Which of the following best describes security roles in Dataverse?
+
+Choices:
+-
+Groups of permissions assigned to users that define their access level
+-
+Teams responsible for auditing system activity
+-
+The physical locations of business units
+-
+Logs of user activities in the system
+Response: Groups of permissions assigned to users that define their access level
+
+Feedback: Correct. Security roles control what users can do within Dataverse.
+
+Correct answer: Groups of permissions assigned to users that define their access level
+
+Score: 1 out of 1 Yes
+
+Question 43
+ You are designing a data model in Microsoft Dataverse. Which of the following characteristics can you define while creating a new table?
+
+Choices:
+-
+Display name
+-
+Table type
+-
+Schema name
+-
+Auto-populated record data
+Response: Display name
+
+Feedback: Correct. The display name is a key part of defining a table
+
+Response: Table type
+
+Feedback: Correct. Table type (Standard, Activity, Virtual, Elastic) is selectable
+
+Response: Schema name
+
+Feedback: Correct. The schema name defines internal naming for the table.
+
+Correct answer: Display name , Table type , Schema name
+
+Score: 1 out of 1 Yes
+
+Question 44
+ Match each column feature with the correct description:
+
+Items:
+-
+Schema Name
+-
+Column Behavior
+-
+Searchable
+-
+Data Type
+-
+Description
+Choices:
+-
+Controls whether the column is included in search results
+-
+A unique name used in the backend for programmatic reference
+-
+Specifies the kind of data (e.g., text, number, date) stored
+-
+Explains the purpose or intent of the column
+-
+Determines how the column’s data behaves (e.g., simple, calculated)
+Response: Schema Name => A unique name used in the backend for programmatic reference
+
+Response: Column Behavior => Determines how the column’s data behaves (e.g., simple, calculated)
+
+Response: Searchable => Controls whether the column is included in search results
+
+Response: Data Type => Specifies the kind of data (e.g., text, number, date) stored
+
+Response: Description => Explains the purpose or intent of the column
+
+Correct answer: Schema Name => A unique name used in the backend for programmatic reference, Column Behavior => Determines how the column’s data behaves (e.g., simple, calculated), Searchable => Controls whether the column is included in search results, Data Type => Specifies the kind of data (e.g., text, number, date) stored, Description => Explains the purpose or intent of the column
+
+Score: 1 out of 1 Yes
+
+Question 45
+ Which statements about public (system) dashboards are true?
+
+Choices:
+-
+Public dashboards must be published
+-
+Public dashboards are controlled by security
+-
+Public dashboards can be deactivated by users
+-
+Public dashboards cannot contain personal views or charts
+Response: Public dashboards must be published
+
+Feedback: Correct. They must be published to be visible.
+
+Response: Public dashboards are controlled by security
+
+Feedback: Correct. Security controls access to public dashboards
+
+Response: Public dashboards cannot contain personal views or charts
+
+Feedback: Correct. They cannot contain personal views or charts.
+
+Correct answer: Public dashboards must be published , Public dashboards are controlled by security , Public dashboards cannot contain personal views or charts
+
+Score: 1 out of 1 Yes
+
+Question 46
+ Starting a canvas app from a page design allows you to connect your app to Microsoft Dataverse, SharePoint, Excel, and Azure SQL Server.
+
+Choices:
+-
+True
+-
+False
+Response: False
+
+Feedback: Incorrect. The statement is true.
+
+Correct answer: True
+
+Score: 0 out of 1 No
+
+Question 47
+ You are working on an application lifecycle management (ALM) strategy using Power Platform. Your team wants to ensure that customizations and components are packaged for deployment across environments, while maintaining version control and supporting collaborative development. Which of the following approaches best aligns with this goal?
+
+Choices:
+-
+Export individual components manually and import them into each environment.
+-
+Create apps directly in the production environment to avoid deployment overhea
+-
+Use unmanaged solutions to group customizations and track changes during development.
+-
+Use environment variables to store solution metadata and avoid using solutions altogether.
+Response: Use unmanaged solutions to group customizations and track changes during development.
+
+Feedback: Correct. Unmanaged solutions are ideal during development. They allow teams to group components, track changes, and prepare for packaging before moving to production.
+
+Correct answer: Use unmanaged solutions to group customizations and track changes during development.
+
+Score: 1 out of 1 Yes
+
+Question 48
+ Which of the following statements about creating cloud flows in Power Automate is true?
+
+Choices:
+-
+You can only create cloud flows using Copilot in the classic designer.
+-
+Instant cloud flows are triggered by scheduled events.
+-
+Copilot helps you create cloud flows by interpreting natural language prompts.
+-
+Scheduled cloud flows can only be created from templates.
+Response: Copilot helps you create cloud flows by interpreting natural language prompts.
+
+Feedback: Correct. Copilot allows users to describe what they want to automate in natural language, and it helps build the flow accordingly.
+
+Correct answer: Copilot helps you create cloud flows by interpreting natural language prompts.
+
+Score: 1 out of 1 Yes
+
+Question 49
+ Contoso IT has built a Power Platform solution for device procurement. They want to share it with another team in a testing environment, but still allow editing.
+
+Which solution type should they use?
+
+Choices:
+-
+Managed
+-
+Unmanaged
+-
+Default
+-
+Read-only
+Response: Unmanaged
+
+Feedback: Correct. Unmanaged solutions allow editing and are used in development or testing
+
+Correct answer: Unmanaged
+
+Score: 1 out of 1 Yes
+
+Question 50
+ Sara is new to Power Apps and is building her first model-driven app. She wants to allow users to view basic data summaries like lists and totals directly within the app without needing to use external tools.
+
+Which built-in feature should Sara use to display summarized data in her model-driven app?
+
+Choices:
+-
+Power BI embedded dashboards
+-
+Excel Online integration
+-
+Table views with charts
+-
+SQL Server Reporting Services (SSRS)
+Response: Table views with charts
+
+Feedback: Correct. Excel integration is useful for exporting and analyzing data, but it’s not ideal for displaying summaries within the app interface
+
+Correct answer: Table views with charts
+
+Score: 1 out of 1 Yes
+
+Question 51
+ You are guiding a new Power Platform development team on organizing their work using solutions. Which of the following are valid components that can be included in a solution?
+
+Choices:
+-
+Security Roles
+-
+Tables (Data)
+-
+Business Units
+-
+Apps
+-
+Processes
+Response: Security Roles
+
+Feedback: Correct. Security Roles are solution components
+
+Response: Tables (Data)
+
+Feedback: Correct. Tables (Data) are commonly included in solutions.
+
+Response: Apps
+
+Feedback: Correct. Apps can be packaged in a solution.
+
+Response: Processes
+
+Feedback: Correct. Processes like flows can be included in a solution.
+
+Correct answer: Security Roles , Tables (Data) , Apps , Processes
+
+Score: 1 out of 1 Yes
+
+Question 52
+ Match the Power Pages capability with what it enables:
+
+Items:
+-
+Content
+-
+Functionality
+-
+Extensibility
+-
+Security
+Choices:
+-
+Secure access control using Dataverse
+-
+Seamless, device-responsive web design
+-
+Integration with tools like Power BI
+-
+No-code website interaction with Dataverse
+Response: Content => No-code website interaction with Dataverse
+
+Response: Functionality => Seamless, device-responsive web design
+
+Response: Extensibility => Integration with tools like Power BI
+
+Response: Security => Secure access control using Dataverse
+
+Correct answer: Content => Seamless, device-responsive web design, Functionality => No-code website interaction with Dataverse, Extensibility => Integration with tools like Power BI, Security => Secure access control using Dataverse
+
+Score: 0.5 out of 1 
+
+Question 53
+ Match each Power Fx usage scenario with its function:
+
+Items:
+-
+Display only active accounts named “Contoso” or “Fabrikam”
+-
+Move users to the edit screen after clicking a button
+-
+Search records using keywords entered in a search box
+-
+Format a value displayed in a label based on a calculation
+Choices:
+-
+Navigate
+-
+Search
+-
+Filter
+-
+Text()
+Response: Display only active accounts named “Contoso” or “Fabrikam” => Filter
+
+Response: Move users to the edit screen after clicking a button => Navigate
+
+Response: Search records using keywords entered in a search box => Search
+
+Response: Format a value displayed in a label based on a calculation => Text()
+
+Correct answer: Display only active accounts named “Contoso” or “Fabrikam” => Filter, Move users to the edit screen after clicking a button => Navigate, Search records using keywords entered in a search box => Search, Format a value displayed in a label based on a calculation => Text()
+
+Score: 1 out of 1 Yes
+
+Question 54
+ Amit is a Power Platform developer working on a managed solution that has already been deployed to a production environment. He needs to release a new version of the solution that removes some outdated components and includes new ones. However, he wants to ensure that the outdated components are also removed from the target environment during the update process.
+
+Which solution import option should Amit choose to ensure that the outdated components are removed from the target environment?
+
+Choices:
+-
+Update
+-
+Stage for Upgrade
+-
+Overwrite Customizations
+-
+Upgrade
+Response: Upgrade
+
+Feedback: Correct. The Upgrade option removes components from the target environment that are no longer part of the updated solution, ensuring a clean and consistent configuration
+
+Correct answer: Upgrade
+
+Score: 1 out of 1 Yes
+
+Question 55
+ Which of the following are benefits of using Microsoft Dataverse?
+
+Choices:
+-
+It supports rich metadata.
+-
+Tables must be created manually using SQL.
+-
+It integrates with Microsoft Excel add-ins.
+-
+Logic and validation can be applied through business rules and workflows.
+Response: It supports rich metadata.
+
+Feedback: Correct. Dataverse supports rich metadata with relationships and data types.
+
+Response: It integrates with Microsoft Excel add-ins.
+
+Feedback: Correct. Excel add-ins help improve productivity and access Dataverse tables.
+
+Response: Logic and validation can be applied through business rules and workflows.
+
+Feedback: Correct. Business logic and validation are supported through rules and workflows.
+
+Correct answer: It supports rich metadata. , It integrates with Microsoft Excel add-ins. , Logic and validation can be applied through business rules and workflows.
+
+Score: 1 out of 1 Yes
+
+Question 56
+ Contoso Ltd. wants a workflow that begins automatically whenever a record is created or updated in a Dynamics 365 table. Which type of trigger configuration should be used?
+
+Choices:
+-
+Manual trigger
+-
+On-demand process
+-
+Event-based trigger
+-
+Timed batch process
+Response: Event-based trigger
+
+Feedback: Correct. Event-based triggers (e.g., create/update/delete) start workflows automatically
+
+Correct answer: Event-based trigger
+
+Score: 1 out of 1 Yes
+
+Question 57
+ Power Pages only supports authenticated user access through enterprise login providers such as Microsoft Entra ID and Microsoft accounts.
+
+Choices:
+-
+True
+-
+False
+Response: False
+
+Feedback: Correct. Power Pages offers flexibility including anonymous access and various login options
+
+Correct answer: False
+
+Score: 1 out of 1 Yes
+
+Question 58
+ Every table in Microsoft Dataverse must have a Primary Name column that supports multiple lines of text for description purposes.
+
+Choices:
+-
+True
+-
+False
+Response: True
+
+Feedback: Incorrect. The Primary Name column is a single line of text, not multiline.
+
+Correct answer: False
+
+Score: 0 out of 1 No
+
+Question 59
+ Which of the following are key capabilities of Power Pages?
+
+Choices:
+-
+Extensibility using SharePoint and Power BI
+-
+Static HTML-only website generation
+-
+Security enforced through Dataverse
+-
+WYSIWYG design for content creation
+-
+Source control integration via GitHub
+Response: Extensibility using SharePoint and Power BI
+
+Feedback: Correct. Power Pages allows extensibility with Power BI and SharePoint.
+
+Response: Security enforced through Dataverse
+
+Feedback: Correct. Security is based on Dataverse’s model
+
+Response: WYSIWYG design for content creation
+
+Feedback: Correct. A visual WYSIWYG designer is included.
+
+Response: Source control integration via GitHub
+
+Feedback: Incorrect. GitHub integration is not a core capability mentioned for Power Pages.
+
+Correct answer: Extensibility using SharePoint and Power BI , Security enforced through Dataverse , WYSIWYG design for content creation
+
+Score: 0.5 out of 1 
+
+Question 60
+ Which of the following statements is true when importing an unmanaged solution into a Power Platform environment?
+
+Choices:
+-
+Deleting the unmanaged solution removes all its components from the environment
+-
+Unmanaged solutions are imported in a published state and ready to use.
+-
+You can undo changes made by importing an unmanaged solution
+-
+Components from an unmanaged solution remain in the environment even after the solution is deleted.
+Response: Unmanaged solutions are imported in a published state and ready to use.
+
+Feedback: Incorrect. Unlike managed solutions, unmanaged solutions are imported in a draft state and must be published to become active.
+
+Correct answer: Components from an unmanaged solution remain in the environment even after the solution is deleted.
+
+Score: 0 out of 1 
