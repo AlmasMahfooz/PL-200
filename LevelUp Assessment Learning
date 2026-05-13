@@ -10,3 +10,6 @@ The TriggerOutputs() function is used whenever you need to access anything from 
 The triggerFormDataValue() function is used to return a single value matching a key name in form-data or form-encoded trigger outputs. 
 The triggerBody() function is a referencing function that lets you fetch attributes from the body of the trigger.
 The result() function is used to return the inputs and outputs from the top-level actions inside the specified scoped action, such as For_each, Until, and Scope.
+
+
+https://learn.microsoft.com/en-us/power-pages/getting-started/use-design-studio
