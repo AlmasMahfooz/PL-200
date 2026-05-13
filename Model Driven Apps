@@ -7,3 +7,15 @@ https://learn.microsoft.com/en-us/training/modules/command-bar-customize/exercis
 
 guided project 
 https://learn.microsoft.com/en-us/training/modules/guided-project-create-manage-model-driven-apps/
+
+
+A model-driven app, form, and site map component update supports merge behavior. A cloud flow component update uses a top wins behavior where the layer that resides at the top determines
+how the component works at app runtime. A Dataverse table update does not support merge behavior and uses a top wins behavior.
+A canvas app does not support merge behavior and uses a top wins behavior where the layer that resides at the top determines how the component works at app runtime.
+Think of each component type as a stack of layers.
+Some layers merge together, and some layers do not merge — the one on top simply wins.
+Component	Behavior	Meaning
+Model‑driven app, forms, site map	Merge	Layers combine together
+Cloud flow	Top wins	Top layer overrides everything
+Dataverse table	Top wins	No merging; top layer decides
+Canvas app	Top wins	No merging; top layer decides
