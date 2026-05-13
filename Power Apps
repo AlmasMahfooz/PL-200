@@ -1,1 +1,8 @@
 
+The first step in enabling SharePoint document management within a Dataverse environment is to enable server-based SharePoint integration.
+This establishes the secure link between Dataverse and SharePoint, allowing users to upload, open, and manage documents directly from model-driven apps like App1 with minimal setup.
+Once integration is enabled, you can then configure document management settings at the table level. 
+
+
+check:
+https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-notifications
