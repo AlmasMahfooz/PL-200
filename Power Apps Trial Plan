@@ -1,0 +1,29 @@
+Unlike Developer Plan/Environment , Trial Plan/Environment for is tenant level, not personal.That's why the Trial Environment consume organization’s Dataverse capacity.
+Other than Developer Environment all other Environment type is Tenant-Level and use organization Dataverse capicity.
+
+
+Trial (Standard)	         -  Tenant-level	-	Uses tenant’s DB/File/Log capacity
+Trial (Subscription-based) -	Tenant-level	-	Same as production/sandbox behavior
+Production               	 -  Tenant-level	- Full capacity consumption
+Sandbox	                   -  Tenant-level	-	Full capacity consumption
+
+
+
+Yes — admins can:
+
+✔️ Disable trial environment creation
+✔️ Restrict environment creation to specific security groups
+✔️ Delete existing trial environments
+✔️ Monitor capacity usage per environment
+
+
+✔️ Sandbox, production, or trial (subscription-based) environment can be set as in administration mode so that only users with System Administrator or System Customizer security roles 
+are able to sign in to that environment.
+
+Power Apps Trial plans and Trial environments give you temporary, 30-day access to premium features—such as Dataverse, model-driven apps, and premium connectors—before requiring a 
+paid license or conversion to production. Unlike the Developer Plan, trials are designed for short-term evaluation, proofs of concept (POCs), and testing apps with real users.
+
+• Duration & Extensions: Starts at 30 days. You can extend the user trial up to two times (30 days each) for a maximum of 90 days.
+• What It Unlocks: Lets you build and run apps using premium connectors, Dataverse, and AI features across environments.
+• How to Start: Sign up on the Microsoft Power Apps 30-day trial guide using a work or school account, or click a premium feature inside Power Apps to trigger an in-app 
+trial prompt (unless blocked by your tenant admin)
