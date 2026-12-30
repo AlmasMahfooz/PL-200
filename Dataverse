@@ -1,23 +1,30 @@
+1. Create Dataverse Table
+https://learn.microsoft.com/en-us/training/modules/get-started-with-powerapps-common-data-service/3-create-a-cds-entity
+
+2.Import Data in Dataverse Table
+https://learn.microsoft.com/en-us/training/modules/get-started-with-powerapps-common-data-service/4-import-data-into-your-database
+
+3.Table relationship
+https://learn.microsoft.com/en-us/training/modules/get-started-with-powerapps-common-data-service/create-table-relationships
+
+4.Create Custom table and import data
+https://learn.microsoft.com/en-us/training/modules/get-started-with-powerapps-common-data-service/4a-use-data-cds-exercise
+
+5.
+
+
+Exercise :https://learn.microsoft.com/en-us/training/modules/connect-to-other-data-in-powerapps-canvas-app/2-work-with-action-based-data-sources
+
+
 https://learn.microsoft.com/en-us/training/paths/manage-microsoft-power-platform-environment/
 The primary key in Dataverse is a Globally Unique Identifier (GUID), which uniquely identifies each row in a table.
-
 Security can't be assign to the developer Environment in power platform, why?
-
-
-
-working with Environment..
-
-
 
 customization by using solution
 https://learn.microsoft.com/en-us/power-apps/maker/data-platform/solutions-overview
 
-
-
-
 Reddit
 https://www.reddit.com/r/PowerPlatform/comments/1m8ydaf/help_me_understand_if_power_platform_dataverse/
-
 
 Vurtual tables
 https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-virtual-tables-using-connectors?tabs=sql
