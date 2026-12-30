@@ -1,0 +1,54 @@
+#### <b><red>Important Late-2026 / Early-2027 Changes</b></red>
+
+## • 15 November 2026: Sign-ups stopped provisioning new unmanaged developer environments.
+## • 15 December 2026: Plan retirement began, with existing unmanaged developer environments slated for suspension (making apps, flows, agents, Power Pages sites, and data unavailable).
+## • 15 January 2027: Suspended unmanaged developer environments are scheduled for deletion.
+
+                                                      ------------------------------------------------------------------------------
+
+Power Apps Developer Plan license is not assigned to every user by default.
+> Users only get it if they individually sign up for the Developer Plan.
+> Each user can have up to three Developer environments.
+> Or if an admin explicitly assigns the “Power Apps for Developer” license. 
+
+Developer environments are created per user, not per tenant, and are meant only for that user’s experimentation—not for general organizational use.
+Once the user has the license, they can create their own personal Developer environment.
+Developer Plan is free and Never Expires.
+It's Ownership  is Personal(per user) but still visible to admins
+Dataverse with 2GB max is included.(This is other than the tenant capicity)
+Production use is not allowed
+Developer Plan can have Managed Environment
+
+What Admins Can See About Developer Environments
+----------------------------------------------------
+1. Admins can see all Developer environments
+In Power Platform Admin Center → Environments, admins will see:
+a. Environment name
+b. Environment type (Developer)
+c. Owner (the user who created it)
+d. Region
+e. Dataverse database status
+
+2. Admins can open and inspect the environment
+----------------------------------------------------
+Admins can:
+a.View environment details
+b.View capacity usage
+c.View security roles
+d.View Dataverse tables
+e.View apps and flows inside the environment
+
+3. Admins can delete Developer environments
+----------------------------------------------------
+Admins have full authority to:
+a.Delete a user’s Developer environment
+b.Recover it (within the retention window)
+c.Reassign ownership if needed
+
+4. Admins can restrict who can create Developer environments
+--------------------------------------------------------------
+Even though users can sign up for the Developer Plan, admins can block environment creation by:
+a.Restricting environment creation to specific security groups
+b.Blocking Dataverse database creation
+c.Disabling self‑service sign‑up (tenant‑wide)
+
